@@ -15,6 +15,26 @@
  */
 const places = [
   {
+    name: "Boston, MA",
+    coords: [42.3588336, -71.0578303],
+    photos: [
+      { src: "photos/boston-ma-2026-11-28-01.jpg", date: "2026-11-28", caption: "I miss boston :(", spot: [42.3588336, 71.0578303] },
+      { src: "photos/boston-ma-2026-11-28-02.jpg", date: "2026-11-28", caption: "Hi Linda", spot: [42.3588336, 71.0578303] }
+    ]
+  },
+  {
+    name: "New York, NY",
+    coords: [40.7127281, -74.0060152],
+    photos: [
+      { src: "photos/new-york-ny-2026-11-16-01.jpg", date: "2026-11-16", caption: "the trio is soo back!", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-01.jpg", date: "2026-11-26", caption: "thanksgiving, fuong-thanking!", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-02.jpg", date: "2026-11-26", caption: "yayyy", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-03.jpg", date: "2026-11-26", caption: "", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-04.jpg", date: "2026-11-26", caption: "", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-05.jpg", date: "2026-11-26", caption: "", spot: [40.7127281, -74.0060152] }
+    ]
+  },
+  {
     name: "Claremont, CA",
     coords: [34.0966764, -117.7197785],
     photos: [
