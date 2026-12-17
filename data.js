@@ -23,18 +23,6 @@ const places = [
     ]
   },
   {
-    name: "New York, NY",
-    coords: [40.7127281, -74.0060152],
-    photos: [
-      { src: "photos/new-york-ny-2026-11-16-01.jpg", date: "2026-11-16", caption: "the trio is soo back!", spot: [40.7127281, -74.0060152] },
-      { src: "photos/new-york-ny-2026-11-26-01.jpg", date: "2026-11-26", caption: "thanksgiving, fuong-thanking!", spot: [40.7127281, -74.0060152] },
-      { src: "photos/new-york-ny-2026-11-26-02.jpg", date: "2026-11-26", caption: "yayyy", spot: [40.7127281, -74.0060152] },
-      { src: "photos/new-york-ny-2026-11-26-03.jpg", date: "2026-11-26", caption: "", spot: [40.7127281, -74.0060152] },
-      { src: "photos/new-york-ny-2026-11-26-04.jpg", date: "2026-11-26", caption: "", spot: [40.7127281, -74.0060152] },
-      { src: "photos/new-york-ny-2026-11-26-05.jpg", date: "2026-11-26", caption: "", spot: [40.7127281, -74.0060152] }
-    ]
-  },
-  {
     name: "Claremont, CA",
     coords: [34.0966764, -117.7197785],
     photos: [
@@ -296,6 +284,12 @@ const places = [
     name: "New York City, NY",
     coords: [40.7127281, -74.0060152],
     photos: [
+      { src: "photos/new-york-ny-2026-11-16-01.jpg", date: "2026-11-16", caption: "the trio is soo back!", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-01.jpg", date: "2026-11-26", caption: "thanksgiving, fuong-thanking!", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-02.jpg", date: "2026-11-26", caption: "yayyy", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-03.jpg", date: "2026-11-26", caption: "", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-04.jpg", date: "2026-11-26", caption: "", spot: [40.7127281, -74.0060152] },
+      { src: "photos/new-york-ny-2026-11-26-05.jpg", date: "2026-11-26", caption: "", spot: [40.7127281, -74.0060152] },
       { src: "photos/new-york-city-ny-2026-08-04-01.jpg", date: "2026-08-04", caption: "", spot: [40.7127281, -74.0060152] },
       { src: "photos/new-york-city-ny-2026-08-04-02.jpg", date: "2026-08-04", caption: "", spot: [40.7127281, -74.0060152] },
       { src: "photos/new-york-city-ny-2026-08-04-03.jpg", date: "2026-08-04", caption: "", spot: [40.7127281, -74.0060152] },
