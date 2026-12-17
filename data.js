@@ -18,8 +18,8 @@ const places = [
     name: "Boston, MA",
     coords: [42.3588336, -71.0578303],
     photos: [
-      { src: "photos/boston-ma-2026-11-28-01.jpg", date: "2026-11-28", caption: "I miss boston :(", spot: [42.3588336, 71.0578303] },
-      { src: "photos/boston-ma-2026-11-28-02.jpg", date: "2026-11-28", caption: "Hi Linda", spot: [42.3588336, 71.0578303] }
+      { src: "photos/boston-ma-2026-11-28-01.jpg", date: "2026-11-28", caption: "I miss boston :(", spot: [42.3588336, -71.0578303] },
+      { src: "photos/boston-ma-2026-11-28-02.jpg", date: "2026-11-28", caption: "Hi Linda", spot: [42.3588336, -71.0578303] }
     ]
   },
   {
